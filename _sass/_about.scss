@@ -14,6 +14,7 @@
   }
 }
 
+
 .about-page {
   position: relative;
   padding: 0;
@@ -38,7 +39,7 @@
     right: -120px;
     width: 320px;
     height: 320px;
-    background: radial-gradient(circle, rgba(37, 99, 235, 0.05) 0%, transparent 70%);
+    background: none;
     border-radius: 50%;
     pointer-events: none;
     z-index: 0;
@@ -134,4 +135,3 @@
     height: 28px;
   }
 }
-

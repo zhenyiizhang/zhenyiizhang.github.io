@@ -29,7 +29,7 @@
   height: 260px;
   top: -140px;
   right: -90px;
-  background: radial-gradient(circle, var(--global-theme-color) 0%, transparent 70%);
+  background: none;
 }
 
 .cv-hero::after {
@@ -37,7 +37,7 @@
   height: 240px;
   bottom: -140px;
   left: -110px;
-  background: radial-gradient(circle, #ffb347 0%, transparent 70%);
+  background: none;
 }
 
 .cv-hero__content {
