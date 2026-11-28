@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /assets/pdf/
+permalink: /misc/
 title: Misc
 description:
 nav: true
@@ -10,7 +10,7 @@ nav_order: 6
 
 ## Invited Talks
 
-1. *The Thirteen International Conference on Learning Representations* (ICLR), Singapore. Here are the [video](https://www.iclr.cc/virtual/2025/oral/31800) and the [slides](https://www.iclr.cc/media/iclr-2025/Slides/31800_i2NXVyQ.pdf).
+1. *The Thirteenth International Conference on Learning Representations* (ICLR), Singapore. Here are the [video](https://www.iclr.cc/virtual/2025/oral/31800) and the [slides](https://www.iclr.cc/media/iclr-2025/Slides/31800_i2NXVyQ.pdf).
 2. *The 8th Peking University Symposium for Outstanding Ph.D. Students in Computational and Applied Mathematics*, Beijing, China.  
 3. *China Scientific Machine Learning Conference*, Beijing, China. 
 
@@ -24,7 +24,7 @@ nav_order: 6
 - **Real Analysis**, 2023 Fall, Peking University
 
   - Instructor: Dr. [Zhenfu Wang](http://faculty.bicmr.pku.edu.cn/~zhenfuwang/). I worked as a grader. And here are some comments on the homework (in Chinese):
-[HW1](RealAnalHW1.pdf), [HW3](RealAnalHW3.pdf) and [HW5](RealAnalHW5.pdf).
+[HW1](/assets/pdf/RealAnalHW1.pdf), [HW3](/assets/pdf/RealAnalHW3.pdf) and [HW5](/assets/pdf/RealAnalHW5.pdf).
 
 - **Numerical Analysis**, 2024 Spring, Peking University
 

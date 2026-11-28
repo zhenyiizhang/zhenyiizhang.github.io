@@ -14,17 +14,17 @@
   },
   "education": [
     {
-      "institution": "Computational mathematics, School of Mathematical Sciences",
+      "institution": "Computational Mathematics, School of Mathematical Sciences",
       "logo": "/assets/img/pku_logo.png",
       "location": "Beijing, China",
       "url": "https://english.pku.edu.cn/",
       "studyType": "Ph.D. student, Peking University",
       "startDate": "2023-09-01",
       "endDate": "Present",
-      "area": "Physics-informed generative modeling; Computational systems biology; AI for science."
-        },
+      "area": "Physics-informed generative modeling; AI virtual cells & computational systems biology; Agentic AI for science."
+    },
     {
-      "institution": "Mathematics and applied mathematics, Cuiying Honors College",
+      "institution": "Mathematics and Applied Mathematics, Cuiying Honors College",
       "logo": "/assets/img/lzu_logo.png",
       "location": "Lanzhou, China",
       "url": "https://chc.lzu.edu.cn/",
@@ -40,23 +40,28 @@
       "awarder": "Ministry of Education and Peking University"
     },
     {
+      "title": "Outstanding Poster Award",
+      "date": "2025-10-24",
+      "awarder": "CSIAM 2025 Annual Meeting"
+    },
+    {
       "title": "Presidential Ph.D. Fellowship",
       "date": "2025-05-01",
       "awarder": "Peking University"
     },
     {
-      "title": "Scholarship of School of Mathematics Sciences, Peking University",
+      "title": "Scholarship of School of Mathematical Sciences, Peking University",
       "date": "2022-11-01",
-      "awarder": "School of Mathematics Sciences, Peking University"
+      "awarder": "School of Mathematical Sciences, Peking University"
     },
     {
       "title": "National Scholarship (Undergraduate)",
-      "date": "2020-11-01",
+      "date": "2022-11-01",
       "awarder": "Ministry of Education"
     },
     {
       "title": "National Scholarship (Undergraduate)",
-      "date": "2022-11-01",
+      "date": "2020-11-01",
       "awarder": "Ministry of Education"
     }
   ]
