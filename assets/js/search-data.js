@@ -35,7 +35,7 @@ ninja.data = [{
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/assets/pdf/";
+            window.location.href = "/misc/";
           },
         },{id: "news-our-paper-was-accepted-by-commun-comput-phys-tada-this-is-a-joint-work-with-prof-zhennan-zhou-westlake-university-and-shengbo-ma-zhejiang-university",
           title: 'Our paper was accepted by Commun. Comput. Phys. :tada: This is a joint...',
@@ -63,6 +63,18 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-i-received-the-pku-national-scholarship-ph-d-student-and-pku-presidential-ph-d-fellowship-this-year-tada",
           title: 'I received the PKU National Scholarship (Ph.D. student) and PKU Presidential Ph.D. Fellowship...',
+          description: "",
+          section: "News",},{id: "news-our-collaborative-paper-nice-on-non-invasive-embryo-cfdna-enrichment-and-quality-assessment-was-published-in-advanced-science-tada-congratulations-to-xueya-shu-and-our-collaborators-at-pku-third-hospital",
+          title: 'Our collaborative paper NICE on non-invasive embryo cfDNA enrichment and quality assessment was...',
+          description: "",
+          section: "News",},{id: "news-we-released-the-preprint-of-cellcompass-on-biorxiv-an-agentic-ai-system-that-designs-and-validates-virtual-cell-dynamical-models-from-biological-measurements-rocket",
+          title: 'We released the preprint of CellCompass on bioRxiv, an agentic AI system that...',
+          description: "",
+          section: "News",},{id: "news-we-released-the-preprint-of-spatial-cytobridge-on-biorxiv-reconstructing-continuous-virtual-tissue-dynamics-and-cell-cell-interactions-from-spatiotemporal-transcriptomics",
+          title: 'We released the preprint of spatial CytoBridge on bioRxiv, reconstructing continuous virtual tissue...',
+          description: "",
+          section: "News",},{id: "news-two-new-preprints-on-simulation-free-unbalanced-schrödinger-bridges-elysium-and-rigid-motion-invariant-spatiotemporal-flow-matching-horizon-are-out-on-arxiv-great-work-by-zihan-and-jianzhe",
+          title: 'Two new preprints on simulation-free unbalanced Schrödinger bridges (Elysium) and rigid-motion-invariant spatiotemporal flow...',
           description: "",
           section: "News",},{
         id: 'social-github',
