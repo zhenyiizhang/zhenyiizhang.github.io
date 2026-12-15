@@ -76,6 +76,9 @@ ninja.data = [{
           section: "News",},{id: "news-two-new-preprints-on-simulation-free-unbalanced-schrödinger-bridges-elysium-and-rigid-motion-invariant-spatiotemporal-flow-matching-horizon-are-out-on-arxiv-great-work-by-zihan-and-jianzhe",
           title: 'Two new preprints on simulation-free unbalanced Schrödinger bridges (Elysium) and rigid-motion-invariant spatiotemporal flow...',
           description: "",
+          section: "News",},{id: "news-our-team-bat-zhenyi-zhang-zihan-wang-and-yutao-zhou-advised-by-dr-peijie-zhou-won-1st-place-human-team-track-in-the-neurips-2026-virtual-embryo-challenge-achieving-the-highest-score-across-both-human-and-agent-tracks-tada",
+          title: 'Our team (Bat: Zhenyi Zhang, Zihan Wang, and Yutao Zhou, advised by Dr....',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
