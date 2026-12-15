@@ -10,9 +10,10 @@ nav_order: 6
 
 ## Invited Talks
 
-1. *The Thirteenth International Conference on Learning Representations* (ICLR), Singapore. Here are the [video](https://www.iclr.cc/virtual/2025/oral/31800) and the [slides](https://www.iclr.cc/media/iclr-2025/Slides/31800_i2NXVyQ.pdf).
-2. *The 8th Peking University Symposium for Outstanding Ph.D. Students in Computational and Applied Mathematics*, Beijing, China.  
-3. *China Scientific Machine Learning Conference*, Beijing, China. 
+1. *NeurIPS 2026 Virtual Embryo Challenge Workshop* (Winning Solution Presentation, pre-recorded talk), Atlanta, USA. ([Leaderboard](https://virtualembryo.ai/challenge/leaderboard))
+2. *The Thirteenth International Conference on Learning Representations* (ICLR), Singapore. Here are the [video](https://www.iclr.cc/virtual/2025/oral/31800) and the [slides](https://www.iclr.cc/media/iclr-2025/Slides/31800_i2NXVyQ.pdf).
+3. *The 8th Peking University Symposium for Outstanding Ph.D. Students in Computational and Applied Mathematics*, Beijing, China.  
+4. *China Scientific Machine Learning Conference*, Beijing, China. 
 
 ## Services
 

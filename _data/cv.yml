@@ -23,6 +23,9 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - 1st Place (Human Team Track), NeurIPS 2026 Virtual Embryo Challenge
     - year: 2025
       items:
         - National Scholarship (Ph.D. student), Ministry of Education and Peking University

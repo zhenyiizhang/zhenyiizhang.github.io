@@ -35,6 +35,13 @@
   ],
   "awards": [
     {
+      "title": "1st Place (Human Team Track), NeurIPS 2026 Virtual Embryo Challenge",
+      "date": "2026-12-12",
+      "awarder": "NeurIPS 2026 Competition (Organized by Qiu Lab, Stanford University)",
+      "url": "https://virtualembryo.ai/challenge/leaderboard",
+      "summary": "Team Bat (Zhenyi Zhang, Zihan Wang, Yutao Zhou; advised by Dr. Peijie Zhou); highest score across both Human and Agent tracks."
+    },
+    {
       "title": "National Scholarship (Ph.D. student)",
       "date": "2025-11-01",
       "awarder": "Ministry of Education and Peking University"
